@@ -78,6 +78,6 @@
     <text x="108" y="294" class="val" font-weight="600">SimuLab</text>
     <text x="206" y="294" class="muted">— Browser circuit &amp; Arduino simulator</text>
     <text x="580" y="294" class="muted">|</text>
-    <text x="598" y="294" class="muted">synced: <tspan class="key">2027-01-01</tspan> (14 contrib)</text>
+    <text x="598" y="294" class="muted">synced: <tspan class="key">2027-01-01</tspan> (26 contrib)</text>
   </g>
 </svg>
