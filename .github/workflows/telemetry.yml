@@ -25,7 +25,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate emerald SVG cards
+      - name: Generate profile SVG cards
         env:
           GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: nicaatt
@@ -36,7 +36,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if ! git diff --quiet assets/; then
-            git add assets/hero.svg assets/terminal.svg assets/activity.svg
+            git add assets/terminal-overview.svg assets/activity-card.svg
             git commit -m "chore(telemetry): sync GitHub telemetry SVGs"
+            git pull --rebase origin main
             git push
           fi
