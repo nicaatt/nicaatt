@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="316" viewBox="0 0 900 316" role="img" aria-label="Terminal Overview">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#08100d"/>
+      <stop offset="100%" stop-color="#060b09"/>
+    </linearGradient>
+    <linearGradient id="termTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="35%" stop-color="#2dd4bf" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.6px; }
+      .hdr { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11.2px; fill: #6b8f80; }
+      .prompt { fill: #4ade80; font-weight: 600; }
+      .path { fill: #2dd4bf; }
+      .cmd { fill: #f0fdf4; font-weight: 500; }
+      .key { fill: #34d399; }
+      .val { fill: #d1fae5; }
+      .muted { fill: #6b8f80; }
+      .badge-live { fill: #4ade80; font-weight: 600; }
+      .badge-gold { fill: #fbbf24; font-weight: 600; }
+    </style>
+  </defs>
+
+  <!-- Window -->
+  <rect x="0.5" y="0.5" width="899" height="315" rx="12" fill="url(#termBg)" stroke="#1b3329" stroke-width="1"/>
+  <path d="M1,12 Q1,1 12,1 L888,1 Q899,1 899,12 L899,36 L1,36 Z" fill="#0d1915"/>
+  <line x1="1" y1="36" x2="899" y2="36" stroke="#1b3329" stroke-width="1"/>
+  <rect x="24" y="0.5" width="320" height="2" rx="1" fill="url(#termTop)"/>
+
+  <!-- Window Dots & Title -->
+  <circle cx="22" cy="18.5" r="5.5" fill="#1e3a2f" stroke="#2d5747"/>
+  <circle cx="41" cy="18.5" r="5.5" fill="#1e3a2f" stroke="#2d5747"/>
+  <circle cx="60" cy="18.5" r="5.5" fill="#34d399"/>
+  <text x="450" y="22.5" text-anchor="middle" class="hdr">ssh nicaatt@baku.az — zsh — 108×24</text>
+  <text x="878" y="22.5" text-anchor="end" class="hdr" fill="#34d399">● UTF-8</text>
+
+  <!-- Command 1 -->
+  <text x="24" y="64" class="mono"><tspan class="prompt">nicaatt@baku</tspan><tspan class="muted">:</tspan><tspan class="path">~/profile</tspan><tspan class="muted">$ </tspan><tspan class="cmd">neofetch --compact</tspan></text>
+
+  <!-- Left Geometric Emblem (pixel-accurate across all OSes/fonts) -->
+  <g transform="translate(26, 82)">
+    <rect x="0" y="0" width="154" height="122" rx="8" fill="#0b1713" stroke="#1e3f32" stroke-width="1.2"/>
+    <rect x="0" y="0" width="154" height="32" rx="8" fill="#0f231b"/>
+    <line x1="0" y1="32" x2="154" y2="32" stroke="#1e3f32" stroke-width="1"/>
+    <!-- Crisp lightning vector icon -->
+    <path d="M 38 9 L 31 18 L 36 18 L 34 25 L 43 15 L 38 15 Z" fill="#4ade80"/>
+    <text x="52" y="21" class="mono" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="#ecfdf5">NICAATT</text>
+    <text x="77" y="54" text-anchor="middle" class="mono" font-size="11" fill="#34d399">[ JAVA · SPRING ]</text>
+    <text x="77" y="75" text-anchor="middle" class="mono" font-size="11" fill="#2dd4bf">[ TS · REACT    ]</text>
+    <text x="77" y="96" text-anchor="middle" class="mono" font-size="11" fill="#4ade80">[ ROBOTICS · AI ]</text>
+    <line x1="16" y1="110" x2="138" y2="110" stroke="#163026" stroke-width="1"/>
+  </g>
+
+  <!-- Right Key-Value Readout (explicit column x-coordinates) -->
+  <g transform="translate(206, 86)" class="mono">
+    <text x="0" y="14" class="key">user</text><text x="76" y="14" class="muted">::</text><text x="98" y="14" class="val">Nicat Valiyev (@nicaatt)</text>
+    <text x="0" y="35" class="key">roles</text><text x="76" y="35" class="muted">::</text><text x="98" y="35" class="val">Founder @ whoJudge? · IT Lead @ SPE Khazar</text>
+    <text x="0" y="56" class="key">hardware</text><text x="76" y="56" class="muted">::</text><text x="98" y="56" class="val">SteamSpace AZ (3D Printers, Schematics) · Ex-Robotics Instructor</text>
+    <text x="0" y="77" class="key">stack</text><text x="76" y="77" class="muted">::</text><text x="98" y="77" class="val">Java 21 · Spring Boot · TypeScript · React · Python · Arduino</text>
+    <text x="0" y="98" class="key">awards</text><text x="76" y="98" class="muted">::</text><text x="98" y="98"><tspan class="badge-gold">1st FLL Robot Design</tspan><tspan class="muted"> · </tspan><tspan class="val">3rd WRO Future Engineers</tspan><tspan class="muted"> · </tspan><tspan class="val">Bronze STEAM</tspan></text>
+    <text x="0" y="119" class="key">links</text><text x="76" y="119" class="muted">::</text><text x="98" y="119" class="val">linkedin.com/in/nicatvaliyev · dovrelab.vercel.app</text>
+  </g>
+
+  <line x1="24" y1="224" x2="876" y2="224" stroke="#142921" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- Command 2: Live Process Status (aligned columns) -->
+  <text x="24" y="248" class="mono"><tspan class="prompt">nicaatt@baku</tspan><tspan class="muted">:</tspan><tspan class="path">~/profile</tspan><tspan class="muted">$ </tspan><tspan class="cmd">systemctl status projects --no-pager</tspan></text>
+  <g class="mono">
+    <text x="24" y="272" class="badge-live">● active</text>
+    <text x="108" y="272" class="val" font-weight="600">whoJudge?</text>
+    <text x="206" y="272" class="muted">— Competitive programming judge platform</text>
+    <text x="580" y="272" class="muted">|</text>
+    <text x="598" y="272" class="muted">repos: <tspan class="val">2</tspan> public</text>
+
+    <text x="24" y="294" class="badge-live">● live</text>
+    <text x="108" y="294" class="val" font-weight="600">SimuLab</text>
+    <text x="206" y="294" class="muted">— Browser circuit &amp; Arduino simulator</text>
+    <text x="580" y="294" class="muted">|</text>
+    <text x="598" y="294" class="muted">synced: <tspan class="key">2027-01-01</tspan> (14 contrib)</text>
+  </g>
+</svg>
