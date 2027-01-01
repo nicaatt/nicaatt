@@ -1,144 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-label="Nicat Valiyev — Developer Profile">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="216" viewBox="0 0 900 216" role="img" aria-label="Nicat Valiyev — Software &amp; Robotics">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070d0b"/>
-      <stop offset="55%" stop-color="#091310"/>
-      <stop offset="100%" stop-color="#0b1814"/>
+    <linearGradient id="hBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#111920"/>
     </linearGradient>
-    <linearGradient id="nameAccent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#34d399"/>
-      <stop offset="55%" stop-color="#4ade80"/>
-      <stop offset="100%" stop-color="#2dd4bf"/>
+    <linearGradient id="hWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#4ade80" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.25"/>
     </linearGradient>
-    <linearGradient id="topEdge" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#10b981" stop-opacity="0"/>
-      <stop offset="22%" stop-color="#34d399" stop-opacity="0.9"/>
-      <stop offset="50%" stop-color="#2dd4bf" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    <linearGradient id="hWave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.05"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#4ade80" stop-opacity="0.05"/>
     </linearGradient>
-    <radialGradient id="glowLeft" cx="18%" cy="22%" r="48%">
-      <stop offset="0%" stop-color="#10b981" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4ade80"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <radialGradient id="hGlow" cx="82%" cy="42%" r="36%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowRight" cx="85%" cy="75%" r="45%">
-      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.11"/>
-      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="0.85" fill="#34d399" fill-opacity="0.11"/>
-    </pattern>
     <style>
-      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
-      .serif-it { font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
     </style>
   </defs>
 
-  <!-- Outer Frame -->
-  <rect x="0.5" y="0.5" width="899" height="329" rx="14" fill="url(#bgGrad)" stroke="#1b3329" stroke-width="1"/>
-  <rect x="1" y="1" width="898" height="328" rx="13.5" fill="url(#dotGrid)"/>
-  <rect x="1" y="1" width="898" height="328" rx="13.5" fill="url(#glowLeft)"/>
-  <rect x="1" y="1" width="898" height="328" rx="13.5" fill="url(#glowRight)"/>
-  <rect x="28" y="0.5" width="520" height="2" rx="1" fill="url(#topEdge)"/>
+  <rect x="0.5" y="0.5" width="899" height="215" rx="12" fill="url(#hBg)" stroke="#30363d" stroke-width="1"/>
+  <rect x="1" y="1" width="898" height="214" rx="11.5" fill="url(#hGlow)"/>
 
-  <!-- Subtle Circuit Traces (decorative motif) -->
-  <g fill="none" stroke="#10b981" stroke-opacity="0.14" stroke-width="1.2">
-    <path d="M 36 248 L 120 248 L 142 226 L 245 226"/>
-    <circle cx="36" cy="248" r="2.5" fill="#10b981" fill-opacity="0.35"/>
-    <circle cx="245" cy="226" r="2.5" fill="#34d399" fill-opacity="0.35"/>
-    <path d="M 480 42 L 516 42 L 532 58 L 532 238"/>
-    <circle cx="480" cy="42" r="2.5" fill="#2dd4bf" fill-opacity="0.3"/>
+  <!-- Right-side subtle oscilloscope signal artwork -->
+  <g>
+    <line x1="610" y1="86" x2="875" y2="86" stroke="#21262d" stroke-width="1" stroke-dasharray="3 4"/>
+    <line x1="610" y1="48" x2="875" y2="48" stroke="#1b222a" stroke-width="1"/>
+    <line x1="610" y1="124" x2="875" y2="124" stroke="#1b222a" stroke-width="1"/>
+    <polyline points="610.0,86.0 614.1,86.6 618.3,86.9 622.4,86.9 626.6,86.7 630.7,86.2 634.8,85.3 639.0,84.3 643.1,83.0 647.3,81.5 651.4,79.9 655.5,78.3 659.7,76.7 663.8,75.2 668.0,73.8 672.1,72.7 676.2,71.9 680.4,71.4 684.5,71.3 688.7,71.6 692.8,72.3 697.0,73.5 701.1,75.0 705.2,76.9 709.4,79.2 713.5,81.7 717.7,84.4 721.8,87.2 725.9,90.1 730.1,92.9 734.2,95.6 738.4,98.1 742.5,100.3 746.6,102.2 750.8,103.7 754.9,104.7 759.1,105.3 763.2,105.4 767.3,105.0 771.5,104.2 775.6,103.0 779.8,101.4 783.9,99.5 788.0,97.3 792.2,95.0 796.3,92.7 800.5,90.3 804.6,88.0 808.8,85.8 812.9,83.8 817.0,82.1 821.2,80.7 825.3,79.7 829.5,79.0 833.6,78.6 837.7,78.6 841.9,78.9 846.0,79.4 850.2,80.2 854.3,81.2 858.4,82.2 862.6,83.3 866.7,84.3 870.9,85.2 875.0,86.0" fill="none" stroke="url(#hWave2)" stroke-width="1.6" stroke-linecap="round"/>
+    <polyline points="610.0,86.0 614.1,86.4 618.3,87.4 622.4,89.1 626.6,91.1 630.7,93.4 634.8,95.6 639.0,97.5 643.1,98.8 647.3,99.3 651.4,98.9 655.5,97.4 659.7,94.9 663.8,91.4 668.0,87.1 672.1,82.1 676.2,76.8 680.4,71.5 684.5,66.5 688.7,62.2 692.8,58.9 697.0,56.9 701.1,56.3 705.2,57.3 709.4,59.9 713.5,63.9 717.7,69.3 721.8,75.7 725.9,82.7 730.1,90.1 734.2,97.4 738.4,104.2 742.5,110.0 746.6,114.7 750.8,117.9 754.9,119.4 759.1,119.2 763.2,117.3 767.3,113.9 771.5,109.2 775.6,103.5 779.8,97.1 783.9,90.4 788.0,83.9 792.2,77.8 796.3,72.5 800.5,68.3 804.6,65.4 808.8,63.8 812.9,63.5 817.0,64.5 821.2,66.5 825.3,69.3 829.5,72.8 833.6,76.5 837.7,80.1 841.9,83.5 846.0,86.3 850.2,88.4 854.3,89.7 858.4,90.2 862.6,89.9 866.7,89.0 870.9,87.6 875.0,86.0" fill="none" stroke="url(#hWave)" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="668.0" cy="87.1" r="6.5" fill="#4ade80" fill-opacity="0.16"/><circle cx="668.0" cy="87.1" r="2.8" fill="#4ade80"/><circle cx="725.9" cy="82.7" r="6.5" fill="#4ade80" fill-opacity="0.16"/><circle cx="725.9" cy="82.7" r="2.8" fill="#4ade80"/><circle cx="783.9" cy="90.4" r="6.5" fill="#4ade80" fill-opacity="0.16"/><circle cx="783.9" cy="90.4" r="2.8" fill="#4ade80"/><circle cx="825.3" cy="69.3" r="6.5" fill="#4ade80" fill-opacity="0.16"/><circle cx="825.3" cy="69.3" r="2.8" fill="#4ade80"/>
+    <text x="874" y="38" text-anchor="end" class="mono" font-size="9.5" fill="#485665">SIG // 60Hz</text>
   </g>
 
-  <!-- LEFT COLUMN: Identity Deck -->
-  <!-- Status Pill -->
-  <g transform="translate(34, 28)">
-    <rect x="0" y="0" width="276" height="24" rx="12" fill="#0d1d17" stroke="#1e3d31" stroke-width="1"/>
-    <circle cx="14" cy="12" r="3.8" fill="#4ade80"/>
-    <circle cx="14" cy="12" r="7" fill="#4ade80" fill-opacity="0.18"/>
-    <text x="27" y="16" class="mono" font-size="10.5" letter-spacing="1.0" fill="#86efac">BAKU, AZ · KHAZAR UNIV · @NICAATT</text>
+  <!-- Brand Emblem + Name -->
+  <g transform="translate(34, 32)">
+    <rect x="0" y="0" width="46" height="46" rx="11" fill="url(#logoGrad)"/>
+    <path d="M 26 9 L 14 25 L 22.5 25 L 20 37 L 32 21 L 23.5 21 Z" fill="#07130c"/>
+    <text x="62" y="29" class="sans" font-size="32" font-weight="700" letter-spacing="-0.8" fill="#f0f6fc">Nicat Valiyev</text>
+    <text x="274" y="27" class="mono" font-size="13.5" font-weight="500" fill="#4ade80">@nicaatt</text>
+    <text x="62" y="50" class="mono" font-size="12.5" fill="#8b949e">Founder @ <tspan fill="#e6edf3">whoJudge?</tspan>  ·  IT Lead @ <tspan fill="#e6edf3">SPE Khazar</tspan>  ·  Robotics &amp; Software</text>
   </g>
 
-  <!-- Name Display -->
-  <text x="34" y="106" class="sans" font-size="48" font-weight="700" letter-spacing="-1.2" fill="#f0fdf4">Nicat <tspan class="serif-it" font-weight="400" fill="url(#nameAccent)">Valiyev</tspan></text>
+  <!-- Crisp summary -->
+  <text x="34" y="122" class="sans" font-size="14" fill="#c9d1d9">Building competitive programming judges, browser-based electronic circuit simulators,</text>
+  <text x="34" y="143" class="sans" font-size="14" fill="#8b949e">and autonomous robotics systems — bridging backend software with real hardware in Baku.</text>
 
-  <!-- Headline -->
-  <text x="36" y="136" class="mono" font-size="13.5" fill="#a7f3d0">Founder @ whoJudge?  <tspan fill="#3f6255">·</tspan>  IT Lead @ SPE Khazar  <tspan fill="#3f6255">·</tspan>  Robotics</text>
+  <!-- Clean footer bar inside hero (no heavy boxes) -->
+  <line x1="34" y1="168" x2="866" y2="168" stroke="#21262d" stroke-width="1"/>
+  <g transform="translate(34, 193)" class="mono" font-size="11.5">
+    <circle cx="5" cy="-4" r="3.5" fill="#fbbf24"/>
+    <text x="16" y="0" fill="#c9d1d9">1st FLL Robot Design</text>
 
-  <!-- Short Bio Statement -->
-  <text x="36" y="166" class="sans" font-size="13.5" fill="#94a3b8">Building competitive programming judges, browser-based electronics</text>
-  <text x="36" y="186" class="sans" font-size="13.5" fill="#94a3b8">simulators, and autonomous robotics systems from software to hardware.</text>
+    <circle cx="192" cy="-4" r="3.5" fill="#4ade80"/>
+    <text x="203" y="0" fill="#c9d1d9">3rd WRO Future Engineers</text>
 
-  <!-- Focus Tags -->
-  <g transform="translate(34, 206)">
-    <rect x="0" y="0" width="124" height="24" rx="6" fill="#0f231b" stroke="#1f4737"/>
-    <text x="62" y="16" text-anchor="middle" class="mono" font-size="10.8" fill="#6ee7b7">Java · Spring Boot</text>
+    <circle cx="408" cy="-4" r="3.5" fill="#38bdf8"/>
+    <text x="419" y="0" fill="#c9d1d9">Bronze Int'l STEAM Festival</text>
 
-    <rect x="132" y="0" width="118" height="24" rx="6" fill="#0f231b" stroke="#1f4737"/>
-    <text x="191" y="16" text-anchor="middle" class="mono" font-size="10.8" fill="#6ee7b7">TS · JS · React</text>
-
-    <rect x="258" y="0" width="96" height="24" rx="6" fill="#0f231b" stroke="#1f4737"/>
-    <text x="306" y="16" text-anchor="middle" class="mono" font-size="10.8" fill="#6ee7b7">Python · AI</text>
-
-    <rect x="362" y="0" width="112" height="24" rx="6" fill="#0f231b" stroke="#1f4737"/>
-    <text x="418" y="16" text-anchor="middle" class="mono" font-size="10.8" fill="#6ee7b7">Robotics · CAD</text>
-  </g>
-
-  <!-- RIGHT COLUMN: Vertical Domain Stack (3 stacked cards with emerald indicator rails) -->
-  <g transform="translate(552, 28)">
-    <!-- Track 01 -->
-    <rect x="0" y="0" width="314" height="62" rx="9" fill="#0d1915" stroke="#1f3b30" stroke-width="1"/>
-    <rect x="0" y="10" width="3.5" height="42" rx="1.75" fill="#4ade80"/>
-    <text x="16" y="21" class="mono" font-size="9.8" letter-spacing="1.2" fill="#34d399">SYSTEMS &amp; JUDGES</text>
-    <text x="298" y="21" text-anchor="end" class="mono" font-size="9.5" fill="#47695c">01</text>
-    <text x="16" y="39" class="sans" font-size="13.5" font-weight="600" fill="#ecfdf5">whoJudge? &amp; Backend APIs</text>
-    <text x="16" y="54" class="mono" font-size="10.5" fill="#7c9a8e">Java 21 · Spring Boot · Online Judge · REST</text>
-
-    <!-- Track 02 -->
-    <rect x="0" y="72" width="314" height="62" rx="9" fill="#0d1915" stroke="#1f3b30" stroke-width="1"/>
-    <rect x="0" y="82" width="3.5" height="42" rx="1.75" fill="#2dd4bf"/>
-    <text x="16" y="93" class="mono" font-size="9.8" letter-spacing="1.2" fill="#2dd4bf">SIMULATORS &amp; EDTECH</text>
-    <text x="298" y="93" text-anchor="end" class="mono" font-size="9.5" fill="#47695c">02</text>
-    <text x="16" y="111" class="sans" font-size="13.5" font-weight="600" fill="#ecfdf5">SimuLab (DovreLab)</text>
-    <text x="16" y="126" class="mono" font-size="10.5" fill="#7c9a8e">Nodal Solver · Arduino · JS/TS · React</text>
-
-    <!-- Track 03 -->
-    <rect x="0" y="144" width="314" height="62" rx="9" fill="#0d1915" stroke="#1f3b30" stroke-width="1"/>
-    <rect x="0" y="154" width="3.5" height="42" rx="1.75" fill="#10b981"/>
-    <text x="16" y="165" class="mono" font-size="9.8" letter-spacing="1.2" fill="#10b981">ROBOTICS &amp; HARDWARE</text>
-    <text x="298" y="165" text-anchor="end" class="mono" font-size="9.5" fill="#47695c">03</text>
-    <text x="16" y="183" class="sans" font-size="13.5" font-weight="600" fill="#ecfdf5">Autonomous Robots &amp; 3D Fabrication</text>
-    <text x="16" y="198" class="mono" font-size="10.5" fill="#7c9a8e">WRO · FLL · Schematics · 3D Printing</text>
-  </g>
-
-  <!-- BOTTOM RECESSED RECOGNITION RIBBON -->
-  <g transform="translate(34, 258)">
-    <rect x="0" y="0" width="832" height="46" rx="9" fill="#0a1511" stroke="#1b342a" stroke-width="1"/>
-
-    <!-- Stat 1 -->
-    <circle cx="20" cy="23" r="4" fill="#fbbf24"/>
-    <text x="33" y="20" class="sans" font-size="13" font-weight="700" fill="#f0fdf4">1st Place</text>
-    <text x="33" y="36" class="mono" font-size="10" fill="#7c9a8e">FLL Robot Design '23</text>
-
-    <line x1="205" y1="10" x2="205" y2="36" stroke="#1c352b" stroke-width="1"/>
-
-    <!-- Stat 2 -->
-    <circle cx="225" cy="23" r="4" fill="#34d399"/>
-    <text x="238" y="20" class="sans" font-size="13" font-weight="700" fill="#f0fdf4">3rd Place</text>
-    <text x="238" y="36" class="mono" font-size="10" fill="#7c9a8e">WRO Future Engineers '25</text>
-
-    <line x1="428" y1="10" x2="428" y2="36" stroke="#1c352b" stroke-width="1"/>
-
-    <!-- Stat 3 -->
-    <circle cx="448" cy="23" r="4" fill="#2dd4bf"/>
-    <text x="461" y="20" class="sans" font-size="13" font-weight="700" fill="#f0fdf4">Bronze Medal</text>
-    <text x="461" y="36" class="mono" font-size="10" fill="#7c9a8e">Int'l STEAM Festival '22</text>
-
-    <line x1="652" y1="10" x2="652" y2="36" stroke="#1c352b" stroke-width="1"/>
-
-    <!-- Stat 4 -->
-    <circle cx="672" cy="23" r="4" fill="#4ade80"/>
-    <text x="685" y="20" class="sans" font-size="13" font-weight="700" fill="#f0fdf4">IT Lead &amp; Founder</text>
-    <text x="685" y="36" class="mono" font-size="10" fill="#7c9a8e">SPE Khazar · whoJudge?</text>
+    <text x="832" y="0" text-anchor="end" fill="#4ade80">Baku, Azerbaijan</text>
   </g>
 </svg>
