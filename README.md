@@ -22,10 +22,6 @@
   <a href="https://github.com/nicaatt" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=f0f6fc" alt="GitHub" />
   </a>
-  &nbsp;
-  <a href="https://dovrelab.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/SimuLab_Live-161b22?style=for-the-badge&logo=vercel&logoColor=4ade80" alt="SimuLab Live" />
-  </a>
 </div>
 
 <br />
