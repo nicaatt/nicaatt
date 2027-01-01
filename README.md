@@ -12,10 +12,10 @@
 
 <br />
 
-## Telemetry and stack
+## Activity & stack
 
 <div align="center">
-  <img src="./assets/telemetry.svg" alt="Live GitHub Telemetry" width="100%" />
+  <img src="./assets/activity.svg" alt="GitHub Activity & Stack" width="100%" />
 </div>
 
 <br />
