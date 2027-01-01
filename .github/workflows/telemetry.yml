@@ -1,0 +1,42 @@
+name: Sync GitHub Telemetry
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/scripts/generate_svgs.py"
+      - ".github/workflows/telemetry.yml"
+
+jobs:
+  sync-telemetry:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate emerald SVG cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: nicaatt
+        run: python .github/scripts/generate_svgs.py
+
+      - name: Commit updated SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet assets/; then
+            git add assets/hero.svg assets/terminal.svg assets/telemetry.svg
+            git commit -m "chore(telemetry): sync GitHub telemetry SVGs"
+            git push
+          fi
