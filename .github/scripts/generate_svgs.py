@@ -169,13 +169,13 @@ def build_terminal_svg(data: dict) -> str:
 
   <g class="mono">
     <text x="24" y="88" class="key">Name</text><text x="122" y="88" class="dim">:</text><text x="138" y="88" class="val">Nicat Valiyev (@nicaatt) · Baku, Azerbaijan</text>
-    <text x="24" y="110" class="key">Role</text><text x="122" y="110" class="dim">:</text><text x="138" y="110" class="val">Founder @ whoJudge? · IT Lead @ SPE Khazar · SteamSpace Azerbaijan</text>
-    <text x="24" y="132" class="key">Previous</text><text x="122" y="132" class="dim">:</text><text x="138" y="132" class="val">Robotics Instructor @ Simurq Liseyi · R&amp;D Intern @ Enverson · AIESEC</text>
-    <text x="24" y="154" class="key">Core Stack</text><text x="122" y="154" class="dim">:</text><text x="138" y="154" class="val">Java 21 · Spring Boot · JavaScript · TypeScript · React · Python · Arduino</text>
-    <text x="24" y="176" class="key">Featured</text><text x="122" y="176" class="dim">:</text><text x="138" y="176" class="val"><tspan class="accent">SimuLab (DovreLab)</tspan><tspan class="dim"> — Circuit Simulator · </tspan><tspan class="accent">whoJudge?</tspan><tspan class="dim"> — Online Judge</tspan></text>
-    <text x="24" y="198" class="key">Awards</text><text x="122" y="198" class="dim">:</text><text x="138" y="198" class="val">1st FLL Robot Design · 3rd WRO Future Engineers · Bronze Int'l STEAM</text>
-    <text x="24" y="220" class="key">Interests</text><text x="122" y="220" class="dim">:</text><text x="138" y="220" class="val">Algorithms · Competitive Programming · Robotics · AI Agents · EdTech</text>
-    <text x="24" y="242" class="key">LinkedIn</text><text x="122" y="242" class="dim">:</text><text x="138" y="242" class="val">linkedin.com/in/nicatvaliyev  ·  dovrelab.vercel.app</text>
+    <text x="24" y="110" class="key">Role</text><text x="122" y="110" class="dim">:</text><text x="138" y="110" class="val">Founder @ whoJudge? · IT Lead @ SPE Khazar · Sales Specialist @ MakerStore Azerbaijan</text>
+    <text x="24" y="132" class="key">Previous</text><text x="122" y="132" class="dim">:</text><text x="138" y="132" class="val">Robotics Instructor @ Simurq Liseyi · R&amp;D Intern @ Enverson · AIESEC AZ&amp;PL Member</text>
+    <text x="24" y="154" class="key">Core Stack</text><text x="122" y="154" class="dim">:</text><text x="138" y="154" class="val">Java · Arduino · Python · C · C++</text>
+    <text x="24" y="176" class="key">Featured</text><text x="122" y="176" class="dim">:</text><text x="138" y="176" class="val"><tspan class="accent">SimuLab (DovreLab)</tspan><tspan class="dim"> — Circuit Simulator · </tspan><tspan class="accent">whoJudge?</tspan><tspan class="dim"> — whojudge.me</tspan></text>
+    <text x="24" y="198" class="key">Awards</text><text x="122" y="198" class="dim">:</text><text x="138" y="198" class="val">1st FLL Robot Design · 3rd WRO Future Engineers · Bronze in SAF 2022</text>
+    <text x="24" y="220" class="key">Interests</text><text x="122" y="220" class="dim">:</text><text x="138" y="220" class="val">Algorithms · Competitive Programming · Robotics · AI Agents · Embedded Systems</text>
+    <text x="24" y="242" class="key">LinkedIn</text><text x="122" y="242" class="dim">:</text><text x="138" y="242" class="val">linkedin.com/in/nicatvaliyev</text>
     <text x="24" y="264" class="key">Joined</text><text x="122" y="264" class="dim">:</text><text x="138" y="264" class="val">May 2024  <tspan class="dim">|</tspan>  <tspan class="key">Repos:</tspan> <tspan class="accent">{public_repos}</tspan>  <tspan class="dim">|</tspan>  <tspan class="key">Contributions (1y):</tspan> <tspan class="accent">{total_contrib}</tspan></text>
   </g>
 
