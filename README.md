@@ -22,6 +22,14 @@
   <a href="https://github.com/nicaatt" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=f0f6fc" alt="GitHub" />
   </a>
+  &nbsp;
+  <a href="https://dovrelab.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/SimuLab_Live-161b22?style=for-the-badge&logo=vercel&logoColor=4ade80" alt="SimuLab Live" />
+  </a>
+  &nbsp;
+  <a href="https://whojudge.me" target="_blank">
+    <img src="https://img.shields.io/badge/whoJudge%3F-161b22?style=for-the-badge&logo=codeforces&logoColor=38bdf8" alt="whoJudge?" />
+  </a>
 </div>
 
 <br />
@@ -30,7 +38,7 @@
 
 | Project | Focus | Stack | Links |
 |:--|:--|:--|:--|
-| **⚖️ whoJudge?** | Competitive programming & online judge platform | `Java` · `Spring Boot` · `TypeScript` | `Founder` |
+| **⚖️ [whoJudge?](https://whojudge.me)** | Competitive programming & online judge platform | `Java` · `Spring Boot` · `TypeScript` | [whojudge.me](https://whojudge.me) |
 | **⚡ SimuLab (DovreLab)** | Browser-based electronic circuit & Arduino simulator with real-time nodal solver and block editor | `Java 21` · `Spring Boot` · `JavaScript` · `H2` | [Repo](https://github.com/nicaatt/DovreLab) · [Live](https://dovrelab.vercel.app) |
 
 <br />
@@ -41,7 +49,7 @@
 
 | Role | Organization | Period | Focus |
 |:--|:--|:--|:--|
-| 🚀 **Founder** | whoJudge? | Nov 2026 – Present | Online judge architecture & competitive programming tooling |
+| 🚀 **Founder** | [whoJudge?](https://whojudge.me) | Nov 2026 – Present | Online judge architecture & competitive programming tooling |
 | 💻 **IT Team Lead** | SPE Khazar University Student Chapter | Aug 2026 – Present | Technical leadership & student chapter IT systems |
 | 🛠️ **Sales & Technical Specialist** | SteamSpace Azerbaijan | Jun 2026 – Present | 3D printers, schematics, hardware & technical support |
 | 🤖 **Robotics Instructor** | Simurq Liseyi | Oct 2026 – Nov 2026 | Classroom robotics & embedded programming instruction |
